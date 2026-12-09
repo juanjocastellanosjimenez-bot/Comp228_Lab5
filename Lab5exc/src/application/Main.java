@@ -108,8 +108,17 @@ public class Main extends Application {
 	statusLabel.setText("Registration accepted for " + name);
 	}
 	});
+	// 7. Clear button: reset all fields and the status message
+	clearButton.setOnAction(event -> {
+	idField.clear();
+	nameField.clear();
+	emailField.clear();
+	programBox.getSelectionModel().clearSelection();
+	statusLabel.setStyle("-fx-text-fill: black;");
+	statusLabel.setText("Form cleared.");
+	});
 			 
-	//5.BORDERPANE
+	//BORDERPANE
 	 BorderPane root = new BorderPane();
 	 root.setTop(header);
 	 root.setLeft(navigation);
